@@ -1,3 +1,2 @@
 # hew there
-hi 
-ok
+hi i am practising git branching
